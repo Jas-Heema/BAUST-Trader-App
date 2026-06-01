@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "59313896850",
+    "project_id": "baust-trader-7c0d1",
+    "storage_bucket": "baust-trader-7c0d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59313896850:android:0baad3432be570c8a2154b",
+        "android_client_info": {
+          "package_name": "com.example.bausttrader"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjjDU0VXtF8T0szh7-uGjf_xwq4w9971U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

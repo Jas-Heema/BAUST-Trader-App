@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BaustTrader" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_green</item>
+        <item name="android:windowBackground">@color/background_white</item>
+        <item name="colorPrimaryContainer">@color/accent_green</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+    </style>
+
+    <style name="Theme.BaustTrader" parent="Base.Theme.BaustTrader" />
+
+    <!-- Outlined TextInputLayout Style -->
+    <style name="Widget.BaustTrader.TextInputLayout.OutlinedBox" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/primary_green</item>
+        <item name="hintTextColor">@color/primary_green</item>
+    </style>
+
+    <!-- Rounded MaterialButton Style -->
+    <style name="Widget.BaustTrader.Button" parent="Widget.Material3.Button">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.BaustTrader.Button.Rounded</item>
+        <item name="backgroundTint">@color/primary_green</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.BaustTrader.Button.Rounded" parent="">
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.BaustTrader.Circle" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

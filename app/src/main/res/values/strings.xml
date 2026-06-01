@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BAUST TRADER</string>
+    <string name="username_placeholder">@username</string>
+</resources>
